@@ -1,0 +1,146 @@
+2026-12-17 17:40:36,815 - INFO - Connected to server at 127.0.0.1:5000
+2026-12-17 17:40:36,815 - INFO - Message sent to server.
+2026-12-17 17:40:37,242 - INFO - Response received from server.
+2026-12-17 17:40:37,242 - INFO - User logged in successfully: guiuser02
+2026-12-17 17:40:37,269 - INFO - Requesting contact list from server.
+2026-12-17 17:40:37,269 - INFO - Message sent to server.
+2026-12-17 17:40:37,270 - INFO - Response received from server.
+2026-12-17 17:40:38,528 - INFO - Requesting conversation history with user ID 7.
+2026-12-17 17:40:38,528 - INFO - Message sent to server.
+2026-12-17 17:40:38,530 - INFO - Response received from server.
+2026-12-17 17:40:39,120 - INFO - Requesting conversation history with user ID 7.
+2026-12-17 17:40:39,120 - INFO - Message sent to server.
+2026-12-17 17:40:39,122 - INFO - Response received from server.
+2026-12-17 17:41:00,343 - INFO - Message sent to server.
+2026-12-17 17:41:00,344 - INFO - Client connection closed.
+2026-12-17 17:41:00,344 - ERROR - Failed to receive response: [WinError 10038] An operation was attempted on something that is not a socket
+2026-12-17 17:41:00,344 - INFO - Client connection closed.
+2026-12-17 17:41:16,393 - INFO - Connected to server at 127.0.0.1:5000
+2026-12-17 17:41:16,393 - INFO - Message sent to server.
+2026-12-17 17:41:16,824 - INFO - Response received from server.
+2026-12-17 17:41:16,824 - INFO - User logged in successfully: guiuser03
+2026-12-17 17:41:16,842 - INFO - Requesting contact list from server.
+2026-12-17 17:41:16,843 - INFO - Message sent to server.
+2026-12-17 17:41:16,844 - INFO - Response received from server.
+2026-12-17 17:41:18,032 - INFO - Requesting conversation history with user ID 6.
+2026-12-17 17:41:18,032 - INFO - Message sent to server.
+2026-12-17 17:41:18,034 - INFO - Response received from server.
+2026-12-17 17:41:24,776 - INFO - Message sent to server.
+2026-12-17 17:41:24,776 - INFO - Image transfer request sent: python images.png to user 6
+2026-12-17 17:41:24,784 - INFO - Response received from server.
+2026-12-17 17:41:29,688 - INFO - Message sent to server.
+2026-12-17 17:41:29,688 - INFO - Client connection closed.
+2026-12-17 17:41:29,688 - ERROR - Failed to receive response: [WinError 10038] An operation was attempted on something that is not a socket
+2026-12-17 17:41:29,688 - INFO - Client connection closed.
+2026-12-17 17:41:52,112 - INFO - Connected to server at 127.0.0.1:5000
+2026-12-17 17:41:52,113 - INFO - Message sent to server.
+2026-12-17 17:41:52,542 - INFO - Response received from server.
+2026-12-17 17:41:52,542 - INFO - User logged in successfully: guiuser02
+2026-12-17 17:41:52,559 - INFO - Requesting contact list from server.
+2026-12-17 17:41:52,559 - INFO - Message sent to server.
+2026-12-17 17:41:52,560 - INFO - Response received from server.
+2026-12-17 17:41:56,264 - INFO - Requesting conversation history with user ID 7.
+2026-12-17 17:41:56,265 - INFO - Message sent to server.
+2026-12-17 17:41:56,267 - INFO - Response received from server.
+2026-12-17 17:42:08,304 - INFO - Message sent to server.
+2026-12-17 17:42:08,304 - INFO - Image transfer request sent: python images.png to user 7
+2026-12-17 17:42:08,313 - INFO - Response received from server.
+2026-12-17 17:42:20,392 - INFO - Message sent to server.
+2026-12-17 17:42:20,392 - INFO - Client connection closed.
+2026-12-17 17:42:20,393 - ERROR - Failed to receive response: [WinError 10038] An operation was attempted on something that is not a socket
+2026-12-17 17:42:20,393 - INFO - Client connection closed.
+2026-12-17 17:42:26,657 - INFO - Connected to server at 127.0.0.1:5000
+2026-12-17 17:42:26,658 - INFO - Message sent to server.
+2026-12-17 17:42:27,090 - INFO - Response received from server.
+2026-12-17 17:42:27,090 - INFO - User logged in successfully: guiuser03
+2026-12-17 17:42:27,108 - INFO - Requesting contact list from server.
+2026-12-17 17:42:27,108 - INFO - Message sent to server.
+2026-12-17 17:42:27,109 - INFO - Response received from server.
+2026-12-17 17:42:29,456 - INFO - Requesting conversation history with user ID 6.
+2026-12-17 17:42:29,456 - INFO - Message sent to server.
+2026-12-17 17:42:29,458 - INFO - Response received from server.
+2026-12-17 17:42:33,904 - INFO - Requesting conversation history with user ID 6.
+2026-12-17 17:42:33,904 - INFO - Message sent to server.
+2026-12-17 17:42:33,906 - INFO - Response received from server.
+2026-12-17 17:42:37,624 - INFO - Message sent to server.
+2026-12-17 17:42:37,624 - ERROR - Failed to receive response: [WinError 10038] An operation was attempted on something that is not a socket
+2026-12-17 17:42:37,624 - INFO - Client connection closed.
+2026-12-17 17:42:37,624 - INFO - Client connection closed.
+2026-12-17 17:57:20,582 - INFO - Connected to server at 127.0.0.1:5000
+2026-12-17 17:57:20,582 - INFO - Message sent to server.
+2026-12-17 17:57:21,014 - INFO - Response received from server.
+2026-12-17 17:57:21,014 - INFO - User logged in successfully: guiuser02
+2026-12-17 17:57:21,036 - INFO - Requesting contact list from server.
+2026-12-17 17:57:21,036 - INFO - Message sent to server.
+2026-12-17 17:57:21,037 - INFO - Response received from server.
+2026-12-17 17:57:22,336 - INFO - Requesting conversation history with user ID 7.
+2026-12-17 17:57:22,336 - INFO - Message sent to server.
+2026-12-17 17:57:22,338 - INFO - Response received from server.
+2026-12-17 17:57:23,464 - INFO - Requesting conversation history with user ID 7.
+2026-12-17 17:57:23,464 - INFO - Message sent to server.
+2026-12-17 17:57:23,466 - INFO - Response received from server.
+2026-12-17 17:57:49,107 - INFO - Connected to server at 127.0.0.1:5000
+2026-12-17 17:57:49,107 - INFO - Message sent to server.
+2026-12-17 17:57:49,542 - INFO - Response received from server.
+2026-12-17 17:57:49,542 - INFO - User logged in successfully: guiuser03
+2026-12-17 17:57:49,564 - INFO - Requesting contact list from server.
+2026-12-17 17:57:49,564 - INFO - Message sent to server.
+2026-12-17 17:57:49,565 - INFO - Response received from server.
+2026-12-17 17:57:50,633 - INFO - Requesting conversation history with user ID 6.
+2026-12-17 17:57:50,633 - INFO - Message sent to server.
+2026-12-17 17:57:50,635 - INFO - Response received from server.
+2026-12-17 17:57:52,072 - INFO - Requesting conversation history with user ID 6.
+2026-12-17 17:57:52,072 - INFO - Message sent to server.
+2026-12-17 17:57:52,074 - INFO - Response received from server.
+2026-12-17 17:57:53,476 - WARNING - Server response timed out.
+2026-12-17 17:58:22,088 - WARNING - Server response timed out.
+2026-12-17 17:58:23,486 - WARNING - Server response timed out.
+2026-12-17 17:58:52,098 - WARNING - Server response timed out.
+2026-12-17 17:58:53,501 - WARNING - Server response timed out.
+2026-12-17 17:59:22,102 - WARNING - Server response timed out.
+2026-12-17 17:59:23,137 - INFO - Message sent to server.
+2026-12-17 17:59:23,137 - INFO - Image transfer request sent: python images.png to user 7
+2026-12-17 17:59:23,149 - INFO - Response received from server.
+2026-12-17 17:59:23,154 - INFO - Response received from server.
+2026-12-17 17:59:53,154 - WARNING - Server response timed out.
+2026-12-17 17:59:53,154 - WARNING - Server response timed out.
+2026-12-17 18:00:23,157 - WARNING - Server response timed out.
+2026-12-17 18:00:53,165 - WARNING - Server response timed out.
+2026-12-17 18:01:23,179 - WARNING - Server response timed out.
+2026-12-17 18:01:53,181 - WARNING - Server response timed out.
+2026-12-17 18:02:23,193 - WARNING - Server response timed out.
+2026-12-17 18:02:53,208 - WARNING - Server response timed out.
+2026-12-17 18:03:05,169 - INFO - Requesting conversation history with user ID 7.
+2026-12-17 18:03:05,169 - INFO - Message sent to server.
+2026-12-17 18:03:05,171 - INFO - Response received from server.
+2026-12-17 18:03:23,219 - WARNING - Server response timed out.
+2026-12-17 18:03:35,173 - WARNING - Server response timed out.
+2026-12-17 18:03:43,417 - INFO - Requesting conversation history with user ID 7.
+2026-12-17 18:03:43,417 - INFO - Message sent to server.
+2026-12-17 18:03:43,419 - INFO - Response received from server.
+2026-12-17 18:03:44,832 - INFO - Requesting conversation history with user ID 7.
+2026-12-17 18:03:44,832 - INFO - Message sent to server.
+2026-12-17 18:03:44,835 - INFO - Response received from server.
+2026-12-17 18:03:53,220 - WARNING - Server response timed out.
+2026-12-17 18:04:14,847 - WARNING - Server response timed out.
+2026-12-17 18:04:23,230 - WARNING - Server response timed out.
+2026-12-17 18:04:44,861 - WARNING - Server response timed out.
+2026-12-17 18:04:53,243 - WARNING - Server response timed out.
+2026-12-17 18:05:14,867 - WARNING - Server response timed out.
+2026-12-17 18:05:23,256 - WARNING - Server response timed out.
+2026-12-17 18:05:44,867 - WARNING - Server response timed out.
+2026-12-17 18:05:53,261 - WARNING - Server response timed out.
+2026-12-17 18:06:14,883 - WARNING - Server response timed out.
+2026-12-17 18:06:23,271 - WARNING - Server response timed out.
+2026-12-17 18:06:44,885 - WARNING - Server response timed out.
+2026-12-17 18:06:53,279 - WARNING - Server response timed out.
+2026-12-17 18:07:14,890 - WARNING - Server response timed out.
+2026-12-17 18:07:23,281 - WARNING - Server response timed out.
+2026-12-17 18:07:44,891 - WARNING - Server response timed out.
+2026-12-17 18:07:53,293 - WARNING - Server response timed out.
+2026-12-17 18:08:14,907 - WARNING - Server response timed out.
+2026-12-17 18:08:23,305 - WARNING - Server response timed out.
+2026-12-17 18:08:44,917 - WARNING - Server response timed out.
+2026-12-17 18:08:53,311 - WARNING - Server response timed out.
+2026-12-17 18:09:13,543 - ERROR - Failed to receive response: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-12-17 18:09:13,543 - INFO - Client connection closed.
